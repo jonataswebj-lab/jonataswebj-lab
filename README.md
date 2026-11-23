@@ -4,8 +4,10 @@ I'm Jônatas Zachert, I'm studying programming, learning by creating projects wi
 <br>
 <br>
 
- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/250px-HTML5_logo_and_wordmark.svg.png" alt="html-logo" width=100px />
- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/500px-CSS3_logo_and_wordmark.svg.png" alt="css-logo" width=80px />
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+
+
 <br>
 <br>
 
@@ -13,7 +15,7 @@ I'm currently learning:
 <br>
 <br>
 
-<img src="https://www.w3schools.com/whatis/img_js.png" alt="javascript-logo" width=80px />
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 <img src="https://miro.medium.com/1*NJSv6DGoKTloI8d8im98zg.png" alt="react-logo" width=150px />
 <br>
 <br>
